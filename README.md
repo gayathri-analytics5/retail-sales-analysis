@@ -56,6 +56,6 @@ The dashboard provides an interactive view of retail business performance and he
 - DAX
 
 ## Author
-[Your Name]
+Vundavalli Gayathri
 
 Aspiring Business Analyst
